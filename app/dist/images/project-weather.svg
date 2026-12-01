@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0d0d0d" />
+  <rect x="40" y="36" width="560" height="328" rx="10" fill="#141414" stroke="#262626" />
+  <rect x="76" y="72" width="220" height="34" rx="6" fill="#1c1c1c" stroke="#262626" />
+  <rect x="308" y="72" width="86" height="34" rx="6" fill="#ffffff" />
+  <rect x="76" y="132" width="240" height="168" rx="8" fill="#1a1a1a" stroke="#262626" />
+  <rect x="336" y="132" width="228" height="76" rx="8" fill="#1a1a1a" stroke="#262626" />
+  <rect x="336" y="224" width="228" height="76" rx="8" fill="#1a1a1a" stroke="#262626" />
+  <circle cx="136" cy="196" r="28" stroke="#f5f5f5" stroke-width="2" />
+  <rect x="184" y="182" width="90" height="24" rx="4" fill="#f5f5f5" fill-opacity="0.9" />
+  <rect x="184" y="216" width="70" height="12" rx="3" fill="#737373" />
+  <text x="560" y="340" text-anchor="end" fill="#525252" font-family="sans-serif" font-size="14" font-weight="600">WEATHER · ASP.NET API</text>
+</svg>
